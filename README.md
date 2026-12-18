@@ -10,7 +10,7 @@ To resolve duplicates, blank titles, and remakes across overlapping rows, a uniq
 - **Tableau Public Dashboard:** [View Interactive Dashboard](https://public.tableau.com/app/profile/denoy.bailey/viz/VideoGameIndustrySalesCriticalReceptionAnalysis1980-2016/VideoGameDashboard)
 - **How to Use:** Filter the charts by **Media Format** (Cartridge vs. Disc / Digital) and **Console Generation** (2nd Gen through 8th Gen plus PC) to explore sales trends, regional comparisons, and review score relationships.
 
-![Tableau Dashboard Screenshot](4.%20Tableau%20Dashboard%20Screenshot.png)
+![Tableau Dashboard Screenshot](4%20Tableau%20Dashboard%20Screenshot.png)
 
 ## Research Questions
 1. **Media Format Shift:** How did total sales, title output, and average sales per title change moving from ROM cartridges to optical discs and digital platforms?
