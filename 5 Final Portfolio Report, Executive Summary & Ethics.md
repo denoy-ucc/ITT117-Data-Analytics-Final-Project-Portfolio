@@ -26,6 +26,9 @@
 
 https://public.tableau.com/app/profile/denoy.bailey/viz/VideoGameIndustrySalesCriticalReceptionAnalysis1980-2016/VideoGameDashboard
 
+##### **GitHub Repository:**
+
+https://github.com/denoy-ucc/ITT117-Data-Analytics-Final-Project-Portfolio
 
 
 ###### **How to Use the Dashboard:**
