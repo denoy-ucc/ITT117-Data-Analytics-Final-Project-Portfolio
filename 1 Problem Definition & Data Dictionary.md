@@ -41,7 +41,7 @@ The dataset ('Video\_Games\_Sales\_as\_at\_22\_Dec\_2016.csv') was downloaded fr
 
 It combines physical retail game sales (originally from VGChartz) with review scores (from Metacritic), covering 16,719 rows and 16 columns for games released between 1980 and 2016. It contains no Personally Identifiable Information (PII), as it only tracks commercial video game titles and sales numbers.
 
-
+The 16,715 cleaned rows represent platform-specific releases across 11,562 unique game titles, since multi-platform games appear once per console.
 
 ##### **Primary and Foreign Keys**
 
