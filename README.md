@@ -2,7 +2,7 @@
 **UCC ITT117 Introduction to Data Science and Programming — Final Project Portfolio**
 
 ## Project Overview
-This project analyzes global physical retail video game sales and review scores from 1980 to 2016 using **Excel**, **SQLite**, and **Tableau**. Based on a cleaned Kaggle dataset ("Video_Games_Sales_as_at_22_Dec_2016.csv") of **16,715 records** (originally 16,719 rows combining VGChartz sales and Metacritic scores), it serves as a historical examination of the physical retail era prior to modern digital downloads, subscriptions, and mobile gaming.
+This project analyzes global physical retail video game sales and review scores from 1980 to 2016 using **Excel**, **SQLite**, and **Tableau**. Based on a cleaned Kaggle dataset ("Video_Games_Sales_as_at_22_Dec_2016.csv") of **16,715 platform-release records across 11,562 unique game titles** (originally 16,719 rows combining VGChartz sales and Metacritic scores), it serves as a historical examination of the physical retail era prior to modern digital downloads, subscriptions, and mobile gaming.
 
 To resolve duplicates, blank titles, and remakes across overlapping rows, a unique **Game_ID** Primary Key (1–16,715) was created, with **Platform** and **Publisher** acting as Foreign Keys linking to separate lookup tables.
 
@@ -22,7 +22,7 @@ To resolve duplicates, blank titles, and remakes across overlapping rows, a uniq
 - **Media Format Shift:** Disc/Digital platforms nearly tripled total releases and sales (**12,288 titles / 6,478.91M units**) compared to Cartridge platforms (**4,427 titles / 2,438.48M units**), yet average sales per game stayed nearly identical (**0.53M vs. 0.55M**) thanks to Nintendo's flagship cartridge franchises (*Mario*, *Pokémon*).
 - **Console Lifecycle:** The 7th Generation peaked at **7,272 games / 3,920.10M units**, dropping to **1,739 games / 869.04M units** in the 8th Generation due to the December 2016 cutoff, early Wii U and Xbox One setbacks, and the lack of launch backwards compatibility on PS4 and Xbox One.
 - **Regional Divergence:** North America and Europe favored **Action**, **Sports**, and **Shooter** titles from Western publishers (EA, Activision), while Japan led in **Role-Playing** games (**150.30M JP**), handhelds, and domestic publishers (Nintendo, Namco Bandai Games).
-- **Sales vs. Critic Scores:** Modestly rated top-sellers like *Wii Play* (58 score, 28.92M units) and *Kinect Adventures!* (61 score, 21.81M units) were distorted by **hardware bundling**. Once separated from pack-ins, critic scores align much more closely with standalone blockbusters like *Grand Theft Auto V* (97 score, 21.04M units on PS3).
+- **Sales vs. Critic Scores:** Modestly rated top-sellers like *Wii Play* (58 score, 28.92M units) and *Kinect Adventures!* (61 score, 21.81M units) were distorted by **hardware bundling**. Once separated from pack-ins, critic scores align much more closely with standalone blockbusters like *Grand Theft Auto V* (97 score, 21.04M units on PS3). The dashboard scatter plot uses a logarithmic Global Sales scale and shows a **weak positive association that is statistically significant (R^2 = 0.125, p < 0.0001)**.
 
 ## Data Ethics & Limitations Summary
 - **Privacy:** The dataset is publicly available and contains **no Personally Identifiable Information (PII)**.
