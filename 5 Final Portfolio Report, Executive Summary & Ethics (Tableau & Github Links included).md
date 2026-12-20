@@ -35,7 +35,7 @@ https://github.com/denoy-ucc/ITT117-Data-Analytics-Final-Project-Portfolio
 
 
 
-This interactive dashboard pairs with the high-resolution backup screenshot (4. Tableau Dashboard Screenshot.png) and connects directly to the cleaned Excel dataset (16,715 titles, 1980-2016). Reviewers can use the interactive filters for Media Format (Cartridge vs. Disc / Digital) and Console Generation (2nd Gen through 8th Gen plus PC) to view sales trends, regional comparisons, and review score relationships across all charts.
+This interactive dashboard pairs with the high-resolution backup screenshot (4. Tableau Dashboard Screenshot.png) and connects directly to the cleaned Excel dataset (16,715 platform-release records representing 11,562 unique game titles, 1980-2016). Reviewers can use the interactive filters for Media Format (Cartridge vs. Disc / Digital) and Console Generation (2nd Gen through 8th Gen plus PC) to view sales trends, regional comparisons, and review score relationships across all charts.
 
 
 
@@ -61,7 +61,7 @@ Across the 16,715 cleaned records, the data covers the physical retail era of co
 
 
 
-Moving from ROM cartridges to optical discs and digital platforms nearly tripled both the number of games released and total unit sales. Disc / Digital platforms had 12,288 titles and 6,478.91M units sold, while Cartridge platforms had 4,427 titles and 2,438.48M units sold (Kirubi, 2016).
+Moving from ROM cartridges to optical discs and digital platforms nearly tripled both the number of games released and total unit sales. Disc / Digital platforms had 12,288 platform releases and 6,478.91M units sold, while Cartridge platforms had 4,427 platform releases and 2,438.48M units sold (Kirubi, 2016).
 
 
 
@@ -113,7 +113,7 @@ At first glance, the top-selling games list includes several titles with average
 
 
 
-Looking closer at how those games were sold shows that they were bundled with consoles or accessories rather than bought separately, so their sales numbers grew alongside console hardware sales (IGN, 2025). Once bundled games are separated from standalone releases, high review scores match up much better with major commercial hits, such as Grand Theft Auto V (97 critic score, 21.04M units on PS3 alone).
+Looking closer at how those games were sold shows that they were bundled with consoles or accessories rather than bought separately, so their sales numbers grew alongside console hardware sales (IGN, 2025). Once bundled games are separated from standalone releases, high review scores match up much better with major commercial hits, such as Grand Theft Auto V (97 critic score, 21.04M units on PS3 alone). On a logarithmic Global Sales scale, the trendline shows a weak positive association that is statistically significant (R^2 = 0.125, p < 0.0001), meaning critic scores explain about 12.5% of the variance in sales.
 
 
 
